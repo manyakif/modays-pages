@@ -5,6 +5,8 @@ title: 개인정보 처리방침
 icon: privacy
 alt_ko: /privacy
 alt_en: /en/privacy
+alt_ja: /ja/privacy
+alt_zh: /zh/privacy
 description: mo.Days는 기록을 기기와 본인의 iCloud에만 둡니다. 외부 서버로 보내지 않습니다.
 ---
 

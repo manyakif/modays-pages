@@ -31,6 +31,11 @@
   --sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
   --quote: "Superclarendon", "Rockwell", "Georgia", serif;
 }
+/* 일본어 · 간체 중국어 쪽 — 그 언어의 시스템 글꼴로(한국어 글꼴로 한자를 그리지 않게) */
+:lang(ja) { --sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; }
+:lang(zh-Hans) { --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+/* 한국어의 낱말 단위 줄바꿈(keep-all)은 띄어쓰기가 없는 두 언어에서 「」 뒤에서만 줄을 바꾼다 — 글자 단위로 */
+:lang(ja), :lang(zh-Hans) { word-break: normal; line-break: strict; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #23211E; --bg-alt: #2C2A26; --surface: #393632; --subtle: #34312D; --line: #4B4742;
@@ -111,6 +116,7 @@ ol, ul { padding: 0; list-style: none; }
 .doc-hero .wrap { display: grid; gap: 22px; padding-block: 64px; }
 .doc-hero h1 { font-size: clamp(36px, 5.2vw, 64px); line-height: 1.12; letter-spacing: -.035em; font-weight: 800; color: var(--fg1); text-wrap: balance; }
 :lang(en) .doc-hero h1 { letter-spacing: -.025em; }
+:lang(ja) .doc-hero h1, :lang(zh-Hans) .doc-hero h1 { letter-spacing: -.01em; }
 
 /* ── 본문 — 읽는 단 하나 */
 .doc { padding-block: clamp(48px, 7vw, 88px) clamp(80px, 10vw, 130px); }

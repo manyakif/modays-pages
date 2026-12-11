@@ -5,6 +5,8 @@ title: Privacy Policy
 icon: privacy
 alt_ko: /privacy
 alt_en: /en/privacy
+alt_ja: /ja/privacy
+alt_zh: /zh/privacy
 description: mo.Days keeps your entries only on your device and in your own iCloud. Nothing goes to an external server.
 ---
 

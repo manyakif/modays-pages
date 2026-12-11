@@ -5,6 +5,8 @@ title: 지원
 icon: support
 alt_ko: /support
 alt_en: /en/support
+alt_ja: /ja/support
+alt_zh: /zh/support
 description: mo.Days 이용 중 궁금한 점 — 권한·동기화·백업·mo.Today 연동, 그리고 문의처.
 ---
 
@@ -20,7 +22,7 @@ iOS 설정 > 앱 > Days > 위치 권한이 "앱을 사용하는 동안"으로 �
 
 ### 사진을 붙일 수 없어요
 iOS 설정 > 앱 > Days > 사진 권한을 확인해 주세요.
-"선택한 사진"으로 두셨다면 같은 화면에서 접근할 사진을 더 고를 수 있습니다.
+"제한된 접근"으로 두셨다면 같은 화면에서 접근할 사진을 더 고를 수 있습니다.
 
 ### 녹음이 되지 않아요
 iOS 설정 > 앱 > Days > 마이크 권한이 켜져 있는지 확인해 주세요.

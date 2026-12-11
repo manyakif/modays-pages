@@ -5,6 +5,8 @@ title: Support
 icon: support
 alt_ko: /support
 alt_en: /en/support
+alt_ja: /ja/support
+alt_zh: /zh/support
 description: Questions about mo.Days — permissions, sync, backups, mo.Today, and how to reach us.
 ---
 
@@ -20,7 +22,7 @@ Please also check your internet connection.
 
 ### I can't attach photos
 Check the Photos permission in iOS Settings > Apps > Days.
-If it is set to "Selected Photos", you can add more photos on the same screen.
+If it is set to "Limited Access", you can add more photos on the same screen.
 
 ### Recording doesn't work
 Make sure the Microphone permission is enabled in iOS Settings > Apps > Days.
