@@ -68,6 +68,6 @@ iOSの「設定」>「[ユーザ名]」>「iCloud」でサインインしてい�
 
 ## 情報
 
-- バージョン：1.2
+- バージョン：1.2.1
 - 開発：moPlanet
 - プライバシーポリシー：[modays.app/ja/privacy](/ja/privacy)
