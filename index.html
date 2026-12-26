@@ -458,6 +458,12 @@ ol, ul { padding: 0; list-style: none; }
 @media (min-width: 820px) { .pair-points { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; } }
 
 /* 반려동물 — 오래된 사진이 다시 하루가 되는 카드 석 장(옛 사진 이야기는 /pets/로 이어진다) */
+.pets .pair-head { max-width: none; justify-items: center; text-align: center; }
+.pets .intro .narrow { display: none; }
+@media (max-width: 480px) { .pets .intro .narrow { display: inline; } }
+.story { width: 100%; margin-bottom: clamp(26px, 3.4vw, 44px); display: flex; align-items: center; gap: clamp(16px, 2.4vw, 32px); font-family: "New York", ui-serif, "Iowan Old Style", Georgia, "Times New Roman", serif; font-style: italic; font-size: clamp(25px, 2.7vw, 36px); line-height: 1.2; letter-spacing: -.01em; color: var(--rose-deep); white-space: nowrap; }
+.story::before, .story::after { content: ""; flex: 1; height: 1px; background: currentColor; opacity: .32; }
+.pet-go { text-align: center; }
 .pet-cards { margin-block: 44px 48px; display: grid; gap: 26px; }
 @media (min-width: 820px) { .pet-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; } }
 .pet-cards figcaption { margin-top: 12px; font-size: 14px; color: var(--fg3); }
@@ -778,8 +784,9 @@ footer .who { margin-left: auto; }
   <section class="feature pets" aria-labelledby="pets-title">
     <div class="wrap">
       <div class="pair-head">
+        <p class="story" lang="en">Featured Story</p>
         <h2 id="pets-title">강아지였던 날은,<br>사진첩 저 끝에 있습니다.</h2>
-        <p class="intro">너무 멀어서 잘 가지 않게 되는 곳이지요.<br>mo.Days에서 그 사진을 고르면, 그날이 다시 하루가 됩니다.</p>
+        <p class="intro">너무 멀어서 잘 가지 않게 되는 곳이지요.<br>mo.Days에서 그 사진을 고르면,<br class="narrow"> 그날이 다시 하루가 됩니다.</p>
       </div>
       <div class="pet-cards">
         <figure>
@@ -819,7 +826,7 @@ footer .who { margin-left: auto; }
         <div class="point"><h3>한 줄은 지금 적어도 됩니다</h3><p>그날의 이야기를 아는 사람은 당신뿐입니다. 생각나는 만큼만 적어 두세요.</p></div>
         <div class="point"><h3>그해의 한 장</h3><p>다 예뻐서 못 고르겠다면, 두 장씩만 견주어 보세요.</p></div>
       </div>
-      <a class="pet-more" href="/pets/">이 아이들의 이야기 더 보기</a>
+      <p class="pet-go"><a class="pet-more" href="/pets/">이 아이들의 이야기 더 보기</a></p>
     </div>
   </section>
 
