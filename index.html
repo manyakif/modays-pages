@@ -457,6 +457,12 @@ ol, ul { padding: 0; list-style: none; }
 .pair-points { margin-top: 56px; display: grid; gap: 22px; }
 @media (min-width: 820px) { .pair-points { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; } }
 
+/* 반려동물 — 오래된 사진이 다시 하루가 되는 카드 석 장(옛 사진 이야기는 /pets/로 이어진다) */
+.pet-cards { margin-block: 44px 48px; display: grid; gap: 26px; }
+@media (min-width: 820px) { .pet-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; } }
+.pet-cards figcaption { margin-top: 12px; font-size: 14px; color: var(--fg3); }
+.pet-more { display: inline-block; margin-top: 52px; padding: 14px 28px; border-radius: 99px; background: var(--fg1); color: var(--bg); font-weight: 600; font-size: 17px; text-decoration: none; }
+
 /* 그림 칸이 넓은 절(iPad 한 장) */
 @media (min-width: 900px) { .split.wide-media { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 64px; } }
 
@@ -768,6 +774,55 @@ footer .who { margin-left: auto; }
     </section>
   </div>
 
+  <!-- 반려동물 -->
+  <section class="feature pets" aria-labelledby="pets-title">
+    <div class="wrap">
+      <div class="pair-head">
+        <h2 id="pets-title">강아지였던 날은,<br>사진첩 저 끝에 있습니다.</h2>
+        <p class="intro">너무 멀어서 잘 가지 않게 되는 곳이지요.<br>mo.Days에서 그 사진을 고르면, 그날이 다시 하루가 됩니다.</p>
+      </div>
+      <div class="pet-cards">
+        <figure>
+          <div class="daycard" role="img" aria-label="2006년 10월 2일 월요일, 7,390일 전의 하루 카드 — 새집 안에 엎드려 얼굴을 내민 강아지. 새집이 마음에 드는 모양이다.">
+            <div class="face"><img class="photo" src="/img/pets/card-1002.jpg" alt="" style="--pos: 50% 70%" loading="lazy"><div class="tint on" style="--c: var(--c-orange)"></div></div>
+            <div class="content" aria-hidden="true">
+              <div class="dc-top"><span class="dc-num">2</span><span class="dc-wd">MON</span><span class="dc-rel"><span data-since="2006-10-2">7,390</span>일 전</span></div>
+              <div class="dc-bottom"><span></span><div class="dc-q"><span class="g">“</span><p>새집이 마음에 드는 모양이다.</p></div></div>
+            </div>
+          </div>
+          <figcaption>2006년 10월 2일</figcaption>
+        </figure>
+        <figure>
+          <div class="daycard" role="img" aria-label="2006년 10월 3일 화요일, 7,389일 전의 하루 카드 — 지붕이 벗겨진 집 위로 눈만 내민 강아지. 아니었다.">
+            <div class="face"><img class="photo" src="/img/pets/card-1003.jpg" alt="" style="--pos: 70% 30%" loading="lazy"><div class="tint on" style="--c: var(--c-red)"></div></div>
+            <div class="content" aria-hidden="true">
+              <div class="dc-top"><span class="dc-num">3</span><span class="dc-wd">TUE</span><span class="dc-rel"><span data-since="2006-10-3">7,389</span>일 전</span></div>
+              <div class="dc-bottom"><span></span><div class="dc-q"><span class="g">“</span><p>아니었다.</p></div></div>
+            </div>
+          </div>
+          <figcaption>2006년 10월 3일</figcaption>
+        </figure>
+        <figure>
+          <div class="daycard" role="img" aria-label="2006년 10월 15일 일요일, 7,377일 전의 하루 카드 — 긴 의자에 나란히 엎드린 두 강아지와 그 앞의 작은 집. 손님방이 되었다.">
+            <div class="face"><img class="photo" src="/img/pets/card-1015.jpg" alt="" style="--pos: 50% 100%" loading="lazy"><div class="tint on" style="--c: var(--c-green)"></div></div>
+            <div class="content" aria-hidden="true">
+              <div class="dc-top"><span class="dc-num">15</span><span class="dc-wd">SUN</span><span class="dc-rel"><span data-since="2006-10-15">7,377</span>일 전</span></div>
+              <div class="dc-bottom"><span></span><div class="dc-q"><span class="g">“</span><p>손님방이 되었다.</p></div></div>
+            </div>
+          </div>
+          <figcaption>2006년 10월 15일</figcaption>
+        </figure>
+      </div>
+      <noscript><p class="intro">날수는 2026년 12월 26일을 기준으로 센 것입니다.</p></noscript>
+      <div class="trio-points">
+        <div class="point"><h3>찍은 날로 돌아갑니다</h3><p>오래된 사진을 고르면, 그 사진을 찍은 날의 기록으로 담을 수 있습니다.</p></div>
+        <div class="point"><h3>한 줄은 지금 적어도 됩니다</h3><p>그날의 이야기를 아는 사람은 당신뿐입니다. 생각나는 만큼만 적어 두세요.</p></div>
+        <div class="point"><h3>그해의 한 장</h3><p>다 예뻐서 못 고르겠다면, 두 장씩만 견주어 보세요.</p></div>
+      </div>
+      <a class="pet-more" href="/pets/">이 아이들의 이야기 더 보기</a>
+    </div>
+  </section>
+
   <section class="feature alt pair" aria-labelledby="fp-title">
     <div class="wrap">
       <div class="pair-head">
@@ -1038,6 +1093,19 @@ footer .who { margin-left: auto; }
   hero.addEventListener("focusout", () => pager.classList.remove("hold"));
   new IntersectionObserver(([e]) => pager.classList.toggle("away", !e.isIntersecting)).observe(hero);
   if (!calm) pager.classList.add("run");
+
+  // 지난 날수 — 보는 날(이 기기의 오늘)에 맞춰 센다. 스크립트가 꺼져 있으면 2026.12.26 기준 숫자가 그대로 보인다.
+  const petDays = () => {
+    const now = new Date(), today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    document.querySelectorAll("[data-since]").forEach(el => {
+      const [y, m, d] = el.dataset.since.split("-").map(Number);
+      el.textContent = Math.round((today - Date.UTC(y, m - 1, d)) / 864e5).toLocaleString("ko-KR");
+      const card = el.closest("[role=img]");   // 읽기 도구가 읽는 이름의 숫자도 함께 맞춘다
+      if (card) card.setAttribute("aria-label", card.getAttribute("aria-label").replace(/[\d,]+일 전/, el.textContent + "일 전"));
+    });
+  };
+  petDays();
+  addEventListener("pageshow", petDays);   // 뒤로 가기로 되살아난 화면도 다시 센다
 
   // 하루 카드 흐름 — 끊김 없이 돌도록 한 벌을 더 붙인다(읽기 도구에는 숨김).
   const track = document.getElementById("track");
