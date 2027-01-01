@@ -7,6 +7,7 @@ alt_ko: /support
 alt_en: /en/support
 alt_ja: /ja/support
 alt_zh: /zh/support
+alt_zht: /zh-hant/support
 description: mo.Days 이용 중 궁금한 점 — 권한·동기화·백업·mo.Today 연동, 그리고 문의처.
 ---
 

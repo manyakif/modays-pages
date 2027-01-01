@@ -7,6 +7,7 @@ alt_ko: /privacy
 alt_en: /en/privacy
 alt_ja: /ja/privacy
 alt_zh: /zh/privacy
+alt_zht: /zh-hant/privacy
 description: mo.Days는 기록을 기기와 본인의 iCloud에만 둡니다. 자체 서버는 없습니다.
 ---
 

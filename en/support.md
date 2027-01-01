@@ -7,6 +7,7 @@ alt_ko: /support
 alt_en: /en/support
 alt_ja: /ja/support
 alt_zh: /zh/support
+alt_zht: /zh-hant/support
 description: Questions about mo.Days — permissions, sync, backups, mo.Today, and how to reach us.
 ---
 

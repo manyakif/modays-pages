@@ -7,6 +7,7 @@ alt_ko: /support
 alt_en: /en/support
 alt_ja: /ja/support
 alt_zh: /zh/support
+alt_zht: /zh-hant/support
 description: mo.Daysのよくある質問：アクセス許可、同期、バックアップ、mo.Todayとの連携、お問い合わせ先。
 ---
 

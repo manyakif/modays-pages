@@ -7,6 +7,7 @@ alt_ko: /support
 alt_en: /en/support
 alt_ja: /ja/support
 alt_zh: /zh/support
+alt_zht: /zh-hant/support
 description: 关于 mo.Days 的常见问题——访问权限、同步、备份、mo.Today 关联，以及联系方式。
 ---
 

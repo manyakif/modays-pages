@@ -1,6 +1,6 @@
 <!doctype html>
 {% comment %}일본어 · 중국어 쪽은 문단 안의 줄바꿈을 지운다 — 브라우저가 줄바꿈을 띄어쓰기로 그려 «。» 뒤에 빈칸이 생긴다{% endcomment %}{% capture nl %}
-{% endcapture %}{% assign lang = page.lang | default: 'ko' %}{% if lang == 'en' %}{% assign self = page.alt_en %}{% assign pre = '/en' %}{% assign home = '/en/' %}{% assign og = 'og-en.jpg' %}{% assign t_support = 'Support' %}{% assign t_privacy = 'Privacy Policy' %}{% assign t_footer = 'Footer' %}{% elsif lang == 'ja' %}{% assign self = page.alt_ja %}{% assign pre = '/ja' %}{% assign home = '/en/' %}{% assign og = 'og-en.jpg' %}{% assign t_support = 'サポート' %}{% assign t_privacy = 'プライバシーポリシー' %}{% assign t_footer = 'フッター' %}{% elsif lang == 'zh-Hans' %}{% assign self = page.alt_zh %}{% assign pre = '/zh' %}{% assign home = '/en/' %}{% assign og = 'og-en.jpg' %}{% assign t_support = '支持' %}{% assign t_privacy = '隐私政策' %}{% assign t_footer = '页脚' %}{% else %}{% assign self = page.alt_ko %}{% assign pre = '' %}{% assign home = '/' %}{% assign og = 'og-ko.jpg' %}{% assign t_support = '지원' %}{% assign t_privacy = '개인정보 처리방침' %}{% assign t_footer = '바닥글' %}{% endif %}
+{% endcapture %}{% assign lang = page.lang | default: 'ko' %}{% if lang == 'en' %}{% assign self = page.alt_en %}{% assign pre = '/en' %}{% assign home = '/en/' %}{% assign og = 'og-en.jpg' %}{% assign t_support = 'Support' %}{% assign t_privacy = 'Privacy Policy' %}{% assign t_footer = 'Footer' %}{% elsif lang == 'ja' %}{% assign self = page.alt_ja %}{% assign pre = '/ja' %}{% assign home = '/en/' %}{% assign og = 'og-en.jpg' %}{% assign t_support = 'サポート' %}{% assign t_privacy = 'プライバシーポリシー' %}{% assign t_footer = 'フッター' %}{% elsif lang == 'zh-Hans' %}{% assign self = page.alt_zh %}{% assign pre = '/zh' %}{% assign home = '/en/' %}{% assign og = 'og-en.jpg' %}{% assign t_support = '支持' %}{% assign t_privacy = '隐私政策' %}{% assign t_footer = '页脚' %}{% elsif lang == 'zh-Hant' %}{% assign self = page.alt_zht %}{% assign pre = '/zh-hant' %}{% assign home = '/en/' %}{% assign og = 'og-en.jpg' %}{% assign t_support = '支援' %}{% assign t_privacy = '隱私權政策' %}{% assign t_footer = '頁尾' %}{% else %}{% assign self = page.alt_ko %}{% assign pre = '' %}{% assign home = '/' %}{% assign og = 'og-ko.jpg' %}{% assign t_support = '지원' %}{% assign t_privacy = '개인정보 처리방침' %}{% assign t_footer = '바닥글' %}{% endif %}
 <html lang="{{ lang }}">
 <head>
 <meta charset="utf-8">
@@ -12,6 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://modays.app{{ page.alt_en }}">
 <link rel="alternate" hreflang="ja" href="https://modays.app{{ page.alt_ja }}">
 <link rel="alternate" hreflang="zh-Hans" href="https://modays.app{{ page.alt_zh }}">
+<link rel="alternate" hreflang="zh-Hant" href="https://modays.app{{ page.alt_zht }}">
 <link rel="alternate" hreflang="x-default" href="https://modays.app{{ page.alt_ko }}">
 <link rel="icon" type="image/png" href="/img/icon.png">
 <link rel="apple-touch-icon" href="/img/icon.png">
@@ -43,7 +44,7 @@
 <main class="doc">
   <div class="wrap">
     <article class="prose">
-{% if lang == 'ja' or lang == 'zh-Hans' %}{{ content | replace: nl, '' }}{% else %}{{ content }}{% endif %}
+{% if lang == 'ja' or lang == 'zh-Hans' or lang == 'zh-Hant' %}{{ content | replace: nl, '' }}{% else %}{{ content }}{% endif %}
     </article>
   </div>
 </main>
@@ -58,6 +59,7 @@
       {% if lang != 'en' %}<a href="{{ page.alt_en }}" lang="en">English</a>{% endif %}
       {% if lang != 'ja' %}<a href="{{ page.alt_ja }}" lang="ja">日本語</a>{% endif %}
       {% if lang != 'zh-Hans' %}<a href="{{ page.alt_zh }}" lang="zh-Hans">简体中文</a>{% endif %}
+      {% if lang != 'zh-Hant' %}<a href="{{ page.alt_zht }}" lang="zh-Hant">繁體中文</a>{% endif %}
     </nav>
     <span class="who">moPlanet · moplanetapps@gmail.com</span>
   </div>

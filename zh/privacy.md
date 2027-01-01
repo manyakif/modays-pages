@@ -7,6 +7,7 @@ alt_ko: /privacy
 alt_en: /en/privacy
 alt_ja: /ja/privacy
 alt_zh: /zh/privacy
+alt_zht: /zh-hant/privacy
 description: mo.Days 没有自己的服务器，记录仅保存在你的设备和你自己的 iCloud 中。
 ---
 

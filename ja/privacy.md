@@ -7,6 +7,7 @@ alt_ko: /privacy
 alt_en: /en/privacy
 alt_ja: /ja/privacy
 alt_zh: /zh/privacy
+alt_zht: /zh-hant/privacy
 description: mo.Daysは、記録をデバイスとご自身のiCloudにのみ保存します。独自のサーバーはありません。
 ---
 
