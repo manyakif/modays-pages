@@ -69,6 +69,6 @@ We reply within 1–3 business days.
 
 ## Info
 
-- Version: 1.2.2
+- Version: 1.2.3
 - Developer: moPlanet
 - Privacy Policy: [modays.app/en/privacy](/en/privacy)

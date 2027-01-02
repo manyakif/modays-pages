@@ -69,6 +69,6 @@ mo.Days 是一款用颜色、一句话和照片记录每一天的 App。
 
 ## 信息
 
-- 版本：1.2.2
+- 版本：1.2.3
 - 开发者：moPlanet
 - 隐私政策：[modays.app/zh/privacy](/zh/privacy)
